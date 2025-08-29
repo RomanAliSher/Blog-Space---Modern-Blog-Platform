@@ -80,20 +80,29 @@
 ![Home Page](./public/home.png)
 *Beautiful landing page with modern design and smooth animations*
 
-### 📝 Dashboard
-![Dashboard](./public/loggedin%20home.png)
+### 🏠 Footer Component
+![Home Page](./public/footer.png)
+*Beautiful footer with modern design*
+
+### 📝 AllPosts
+![Your Posts](./public/yourposts.png)
+*Clean dashboard for managing your posts*
+
+### 📝 Your Posts
+![AllPosts](./public/allposts.png)
 *Clean dashboard for authenticated users with post management*
 
 ### 🔐 Authentication
 <div style="display: flex; gap: 20px;">
-<img src="./public/login.png" width="45%" alt="Login Page" />
+<img src="./public/signin.png" width="45%" alt="Login Page" />
 <img src="./public/signup.png" width="45%" alt="Signup Page" />
 </div>
+
 
 *Modern authentication forms with real-time validation*
 
 ### ✍️ Content Creation
-![Add Post](./public/add%20post.png)
+![Add Post](./public/newpost.png)
 *Rich text editor with advanced formatting capabilities*
 
 </div>
@@ -113,7 +122,7 @@ npm >= 8.0.0
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/blogspace.git
+   git clone https://github.com/RomanAliSher/blogspace.git
    cd blogspace
    ```
 

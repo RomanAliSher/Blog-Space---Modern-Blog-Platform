@@ -411,11 +411,6 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
 
 ## 🙏 Acknowledgments
 
@@ -435,6 +430,6 @@ Special thanks to the amazing open-source community:
 
 ⭐ **Star this repo if you found it helpful!**
 
-[Report Bug](issues) • [Request Feature](issues) • [Join Discord](discord-link)
+
 
 </div>

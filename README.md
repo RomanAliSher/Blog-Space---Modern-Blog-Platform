@@ -84,11 +84,11 @@
 ![Home Page](./public/footer.png)
 *Beautiful footer with modern design*
 
-### 📝 AllPosts
+### 📝 Your Posts
 ![Your Posts](./public/yourposts.png)
 *Clean dashboard for managing your posts*
 
-### 📝 Your Posts
+### 📝 All Posts
 ![AllPosts](./public/allposts.png)
 *Clean dashboard for authenticated users with post management*
 

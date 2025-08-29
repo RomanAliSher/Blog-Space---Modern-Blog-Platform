@@ -4,7 +4,7 @@
 
 ![BlogSpace Logo](./public/Logo.png)
 
-**A beautiful, modern blog platform built with React and cutting-edge technologies**
+**A comprehensive, feature-rich blog platform crafted with React 19, Redux Toolkit, React Hook Form, TinyMCE, Appwrite backend, and modern design patterns including Glass Morphism UI, Framer Motion animations, and Tailwind CSS styling**
 
 [![React](https://img.shields.io/badge/React-19.1.0-blue.svg)](https://reactjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.3.5-646CFF.svg)](https://vitejs.dev/)
